@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Standalone MCP server exposing the booking datastore over the Model Context Protocol"
 requires-python = ">=3.11"
 dependencies = [
-    "fastmcp>=3.4.1,<4",  # 3.4.1 floors Starlette at >=1.0.1 (CVE-2026-48710)
+    "fastmcp>=3.4.1,<5",  # 3.4.1 floors Starlette at >=1.0.1 (CVE-2026-48710)
     "sqlalchemy>=2",
     "psycopg[binary]>=3.1",
     "pydantic>=2",
